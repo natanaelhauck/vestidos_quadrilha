@@ -24,6 +24,7 @@ function normalizeSearch(value) {
 
 export function filterDresses(dresses, filters) {
   const search = normalizeSearch(filters.query)
+  const isFullCodeSearch = /^\d+[a-z]+$/.test(search)
   const colorSearch = normalizeSearch(filters.color)
   const selectedPieceType = filters.pieceType || 'todos'
 
@@ -37,7 +38,9 @@ export function filterDresses(dresses, filters) {
     const searchableText = normalizeSearch(
       `${dress.codigo} ${pieceType} ${dress.cor} ${dress.tamanho} ${dress.observacoes}`,
     )
-    const matchesSearch = !search || searchableText.includes(search)
+    const dressCode = normalizeSearch(dress.codigo)
+    const matchesSearch =
+      !search || (isFullCodeSearch ? dressCode === search : searchableText.includes(search))
 
     return matchesStatus && matchesPieceType && matchesColor && matchesSize && matchesSearch
   })
