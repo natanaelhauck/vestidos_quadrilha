@@ -17,17 +17,17 @@ O objetivo principal é reduzir conflito de agenda, preservar histórico operaci
 
 ## Demonstração
 
-![Dashboard](docs/images/dashboard1.png)
+### Dashboard (docs/images/dashboard1.png)
 
-![Vestidos Cadastrados](docs/images/dashboard2.png)
+### Vestidos Cadastrados (docs/images/dashboard2.png)
 
-![Cadastrar Vestido](docs/images/cadastrovestido.png)
+### Cadastrar Vestido (docs/images/cadastrovestido.png)
 
-![Detalhes do Vestido Cadastrado](docs/images/vestido.png)
+### Detalhes do Vestido Cadastrado (docs/images/vestido.png)
 
-![Registrar Aluguel](docs/images/registroaluguel.png)
+### Registrar Aluguel (docs/images/registroaluguel.png)
 
-![Aba de Consulta Financeira](docs/images/financeiro.png)
+### Aba de Consulta Financeira (docs/images/financeiro.png)
 
 ## Funcionalidades
 
